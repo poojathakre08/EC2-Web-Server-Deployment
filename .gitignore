@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment variables
+.env
+
+# SSH Private Keys
+*.pem
+*.ppk
+
+# Node modules (if used)
+node_modules/
+
+# Python cache (if used)
+__pycache__/
+*.pyc
+
+# OS generated files
+*.swp
