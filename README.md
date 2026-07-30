@@ -97,11 +97,13 @@ php -v
 
 ---
 
+
 ### Public Subnet
 
 ![Subnet](screenshots/subnet.png)
 
 ---
+
 
 ### EC2 Instance
 
@@ -109,17 +111,20 @@ php -v
 
 ---
 
+
 ### NGINX Running
 
 ![NGINX](screenshots/nginx-server-running.png)
 
 ---
 
+
 ### Apache Running
 
 ![Apache](screenshots/apache-server-running.png)
 
 ---
+
 
 ## ✅ Verification
 
